@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+results/
+experiments/
+outputs/
+weights/
+rf-detr-*.pth
+datasets/
+wandb/
+
+.venv-inference/

@@ -1,0 +1,20 @@
+{
+  "nvi": {
+    "repository": "https://github.com/weijianan1/NVI.git",
+    "revision": "bbf085c244bdb90dfa894f308f11953c4195b71d",
+    "code_root": "NVI-DEHR",
+    "sha256": {
+      "NVI-DEHR/datasets/nvi_eval.py": "495c5c7e4ab6c5d7ddddc7c54e051ca71a4f65c81b4a437af6f52c9ebe96ab4a",
+      "NVI-DEHR/util/misc.py": "a04091cc16d5f2160022a3929651ca8fbbb96bd9bac4b53d1d862fd48e7c6c09"
+    }
+  },
+  "cafe": {
+    "repository": "https://github.com/dk-kim/CAFE_codebase.git",
+    "revision": "caee21a8ccdd5faadecbc5a5034107084a7cd270",
+    "code_root": ".",
+    "sha256": {
+      "evaluation/cafe_eval.py": "8d7f5d5f2bebaa911e30199036b20fed1cc9d1c31bfebb454b68f1901a50f181",
+      "label_map/group_action_list.pbtxt": "366c26121c44316a96d56574ff13048f52c7782ccf920d8ef03e5a0a3e681e9c"
+    }
+  }
+}

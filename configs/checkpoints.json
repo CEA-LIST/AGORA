@@ -1,0 +1,20 @@
+{
+  "nvi": {
+    "path": "weights/nvi/agora_nvi_det.pt",
+    "sha256": "4aea751de9621ccb179e7e9837eeaabe9f6cbc5270123f3d8e53a95bd2a69227",
+    "tensor_entries": 143,
+    "bytes": 30671561
+  },
+  "cafe_place": {
+    "path": "weights/cafe/agora_cafe_place.pt",
+    "sha256": "a06bf001239db5b6b955ae8462daa615f3b1fefcbc397d74ead80adc3111464a",
+    "tensor_entries": 143,
+    "bytes": 31956228
+  },
+  "cafe_view": {
+    "path": "weights/cafe/agora_cafe_view.pt",
+    "sha256": "eee1172c22e33ef92c2754b23a41c376094da6cc37c62ab824fe3d5e2d9bc961",
+    "tensor_entries": 143,
+    "bytes": 31955026
+  }
+}

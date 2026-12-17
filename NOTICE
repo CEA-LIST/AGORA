@@ -1,0 +1,36 @@
+AGORA: Actor-centric Graph Organization for Relational Activities
+Copyright (c) 2026 Commissariat à l'énergie atomique et aux énergies alternatives (CEA).
+
+Original AGORA code and modifications are released under CeCILL 2.1; see LICENSE.
+Third-party portions retain their original copyrights and license terms.
+
+Gaze-LLE / GazeLLE
+  https://github.com/fkryan/gazelle
+  Copyright (c) 2024 Fiona Ryan.
+  MIT license: licenses/GAZELLE-LICENSE.txt.
+  AGORA is based on Gaze-LLE. Adapted code remains in agora/model.py,
+  agora/backbone.py and agora/utils.py, including actor conditioning, backbone
+  integration, tensor utilities and augmentation. AGORA adds activity queries,
+  membership prediction, matching/losses and consensus for NVI and Cafe.
+  The sinusoidal positional encoding was inherited through Gaze-LLE, whose
+  upstream attribution is https://github.com/wzlxjtu/PositionalEncoding2D.
+
+DINOv2
+  https://github.com/facebookresearch/dinov2
+  Copyright (c) Meta Platforms, Inc. and affiliates.
+  Apache License 2.0: licenses/DINOv2-LICENSE.txt.
+  Source revision: 12592a9bdfea0a6e4ee4767cd5a8d3195c0e3509.
+  AGORA loads the upstream source and pretrained backbone separately. Their
+  license and any notices accompanying the downloaded source remain applicable.
+  See configs/dinov2.json for source and weight download locations and hashes.
+
+DETR
+  https://github.com/facebookresearch/detr
+  Copyright (c) Facebook, Inc. and its affiliates. All Rights Reserved.
+  Apache License 2.0: licenses/DETR-LICENSE.txt.
+  AGORA follows DETR's decoder and Hungarian matching/training design.
+
+RF-DETR, NVI and Cafe
+  Optional RF-DETR and the official NVI/Cafe evaluators are obtained separately
+  and retain their upstream licenses and notices. Dataset images, annotations
+  and third-party pretrained weights are not covered by AGORA's source license.

@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/facebookresearch/dinov2.git",
+  "revision": "12592a9bdfea0a6e4ee4767cd5a8d3195c0e3509",
+  "archive_url": "https://github.com/facebookresearch/dinov2/archive/12592a9bdfea0a6e4ee4767cd5a8d3195c0e3509.zip",
+  "python_file_count": 141,
+  "python_source_sha256": "896b495b7a9e0cc1a796ed88d5aa066e02b366af1bc4ca8beabe1c35961b6ea3",
+  "weights": {
+    "filename": "dinov2_vitb14_pretrain.pth",
+    "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth",
+    "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73"
+  }
+}
